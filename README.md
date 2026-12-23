@@ -20,7 +20,7 @@ Time-bound HMAC-SHA256 capability leases, action verification, and manifest audi
 ## 30-Second Quickstart
 
 ```bash
-git clone https://github.com/1nc0gn30/agent-policy-auditor.git
+git clone https://github.com/NullAITech/agent-policy-auditor.git
 cd agent-policy-auditor
 
 # Start the REST API and web cockpit on 127.0.0.1:8106
@@ -128,6 +128,6 @@ agent-policy-auditor/
 
 MIT License. See [LICENSE](LICENSE).
 
-- **Zoth Studio dossier**: [https://zoth.nullai.tech/tools/agent-policy-auditor](https://zoth.nullai.tech/tools/agent-policy-auditor)
-- **Repository**: [https://github.com/1nc0gn30/agent-policy-auditor](https://github.com/1nc0gn30/agent-policy-auditor)
+- **Zoth Studio dossier**: [https://zoth.tech/tools/agent-policy-auditor](https://zoth.tech/tools/agent-policy-auditor)
+- **Repository**: [https://github.com/NullAITech/agent-policy-auditor](https://github.com/NullAITech/agent-policy-auditor)
 - Engineered by **Neal Frazier Tech** (`@1nc0gn30`) • **NullAI Platform** ([https://nullai.tech](https://nullai.tech))
